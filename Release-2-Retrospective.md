@@ -5,7 +5,7 @@
 ### What could be improved?
 - Update Trello more
 
-### Looking into the future
+### Looking into Release 3
 - Improve main mechanics
 - Early level design 
 - Add boss monster
